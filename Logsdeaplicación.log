@@ -1,0 +1,16 @@
+2026-03-19 18:42:08 - INFO - --- INICIO DE LA APLICACIÓN ---
+2026-03-19 18:42:08 - WARNING -  * Debugger is active!
+2026-03-19 18:42:08 - INFO -  * Debugger PIN: 609-552-558
+2026-03-19 18:42:26 - INFO - --- INICIO DE LA APLICACIÓN ---
+2026-03-19 18:42:26 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-19 18:42:26 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-19 18:42:26 - INFO -  * Restarting with stat
+2026-03-19 18:42:26 - INFO - --- INICIO DE LA APLICACIÓN ---
+2026-03-19 18:42:26 - WARNING -  * Debugger is active!
+2026-03-19 18:42:26 - INFO -  * Debugger PIN: 609-552-558
+2026-03-19 18:42:46 - INFO -  * Detected change in '/Users/Oscar/Documents/flask_auth_app/project/__init__.py', reloading
+2026-03-19 18:42:46 - INFO -  * Restarting with stat
+2026-03-19 18:42:46 - INFO - --- INICIO ---
+2026-03-19 18:42:46 - WARNING -  * Debugger is active!
+2026-03-19 18:42:46 - INFO -  * Debugger PIN: 609-552-558
